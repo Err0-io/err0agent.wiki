@@ -33,5 +33,5 @@ The final step to get you started is to publish via a knowledge base. The knowle
 You can also grant access to your “space” to other users. The free tier starts off with 3 users. To grant the same access to another user as you have initially you will need to grant three roles - “Owner”, “Security Manager” and “Error Master”. Speak with us for more information about roles, any other questions and to upgrade to a paid plan.
 
 See also:
-[err0agent — our open-source agent](https://github.com/Err0-io/err0agent)
-[Our err0agent knowledge base](https://err0agent.err0.io/)
+* [err0agent — our open-source agent](https://github.com/Err0-io/err0agent)
+* [Our err0agent knowledge base](https://err0agent.err0.io/)
